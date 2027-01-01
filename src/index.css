@@ -1,0 +1,8 @@
+@import "tailwindcss";
+body{background:#0E1012;color:#E6EDF3;color-scheme:dark;font-family:system-ui,sans-serif}
+.card{background:#161A1E;border:1px solid #252B33;border-radius:12px;padding:14px}
+input,select,textarea{background:#0E1012;border:1px solid #252B33;border-radius:8px;padding:10px;width:100%;min-width:0}
+input[type=checkbox]{width:22px;height:22px;flex:none}
+button,.btn{min-height:44px;border-radius:8px;padding:0 14px;border:1px solid #252B33}
+.main{background:#3D9A9B;color:#06110f;border:0;font-weight:600}
+.mute{color:#8B949E}
